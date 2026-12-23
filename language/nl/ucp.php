@@ -658,6 +658,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Gebruikersgroepen stellen forumbeheerders beter in staat om gebruikers te beheren. Standaard zul je geplaatst worden in een bepaalde groep, je standaardgroep. Deze groep bepaalt hoe je voor anderen zichtbaar bent, bijvoorbeeld de kleur van je gebruikersnaam, avatar, rang, etc. Afhankelijk van de instellingen van de beheerder kun je al dan niet van groep veranderen. Je kunt ook aan groepen toegevoegd worden of jezelf eraan toevoegen. Sommige groepen kunnen je extra permissies geven om inhoud te kunnen zien of om je mogelijkheden op andere gebieden uit te breiden.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Groepsleiders kunnen de gegevens van hun gebruikersgroepen wijzigen, zoals de naam, beschrijving, kleur, rang of avatar, en leden toevoegen, verwijderen of goedkeuren. Afhankelijk van je permissies zijn sommige van deze opties mogelijk niet beschikbaar.',
 	'GROUP_LEADER'		=> 'Leiderschappen',
 	'GROUP_MEMBER'		=> 'Lidmaatschappen',
 	'GROUP_PENDING'		=> 'Lidmaatschappen in behandeling',

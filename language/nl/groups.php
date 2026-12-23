@@ -62,6 +62,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Weet je zeker dat je een lidmaatschap wil aanvragen voor de geselecteerde groep?',
 	'GROUP_JOINED'						=> 'Succesvol lid geworden van geselecteerde groep.',
 	'GROUP_JOINED_PENDING'				=> 'Succesvol lidmaatschap aangevraagd. Wacht tot een groepsleider je aanvraag goedkeurt.',
+	'GROUP_LEADER_RESTRICTED'			=> 'Sommige groepen waarvan je groepsleider bent, worden hier niet weergegeven. Speciale groepen en groepen met beheerderspermissies kunnen alleen door forumbeheerders worden beheerd via het beheerderspaneel.',
 	'GROUP_LIST'						=> 'Beheer gebruikers',
 	'GROUP_MEMBERS'						=> 'Groepsleden',
 	'GROUP_NAME'						=> 'Groepsnaam',
@@ -80,6 +81,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_GROUP'	=> 'Je moet aangemeld zijn om de groepsdetails te kunnen bekijken.',
 
 	'NO_LEADERS'					=> 'Je bent geen groepsleider.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Speciale groepen en groepen met beheerderspermissies kunnen alleen door forumbeheerders worden beheerd via het beheerderspaneel.',
 	'NOT_LEADER_OF_GROUP'			=> 'De gevraagde operatie kan niet uitgevoerd worden omdat je geen leider bent van de geselecteerde groep.',
 	'NOT_MEMBER_OF_GROUP'			=> 'De gevraagde operatie kan niet uitgevoerd worden omdat je geen lid bent van de geselecteerde groep of je lidmaatschap nog moet worden goedgekeurd.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'Je kunt je lidmaatschap van je standaardgroep niet opzeggen.',

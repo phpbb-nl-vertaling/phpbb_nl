@@ -356,7 +356,8 @@ $lang = array_merge($lang, array(
 	'COOKIE_DOMAIN'				=> 'Cookie-domein',
 	'COOKIE_DOMAIN_EXPLAIN'			=> 'In de meeste gevallen is het cookie-domein optioneel, laat dit leeg als je niet zeker bent.<br><br> Indien je forum samen met andere software geïntegreerd is of indien je meerdere domeinen hebt, kun je het cookie-domein als volgt bepalen: heb je bijvoorbeeld <i>voorbeeld.com</i> en <i>forum.voorbeeld.com</i>, of misschien <i>forum.voorbeeld.com</i> en <i>blog.voorbeeld.com</i>. Verwijder dan de subdomeinen totdat je de gemene deler van het hoofddomein hebt, dus, <i>voorbeeld.com</i>. Voeg nu een punt toe voor het hoofddomein, dus .voorbeeld.com (merk de punt op aan het begin).',
 	'COOKIE_NAME'				=> 'Cookie-naam',
-	'COOKIE_NAME_EXPLAIN'			=> 'Dit mag alles zijn, als het maar uniek is. Wanneer je iets in de cookie-instellingen wijzigt, moet je deze waarde ook wijzigen.',
+	'COOKIE_NAME_EXPLAIN'			=> 'Dit mag alles zijn, als het maar uniek is. De naam mag alleen alfanumerieke tekens, underscores en streepjes bevatten. Wanneer je iets in de cookie-instellingen wijzigt, moet je deze waarde ook wijzigen.',
+	'COOKIE_NAME_INVALID'			=> 'De cookie-naam mag alleen alfanumerieke tekens, underscores en streepjes bevatten.',
 	'COOKIE_NOTICE'				=> 'Cookie-waarschuwing',
 	'COOKIE_NOTICE_EXPLAIN'		=> 'Wanneer ingeschakeld zal er een cookiewaarschuwing aan gebruikers worden weergegeven wanneer ze het forum bezoeken. Dit kan wettelijk verplicht zijn afhankelijk van de inhoud van je forum en de extensies die ingeschakeld zijn.',
 	'COOKIE_PATH'				=> 'Cookie-pad',
@@ -446,7 +447,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Geheim',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Je moet apache authenticatie instellen voordat je phpBB naar deze authenticatie methode schakelt. Onthoud dat de gebruikersnaam die je gebruikt voor apache authenticatie gelijk moet zijn als je phpBB gebruikersnaam. Apache authenticatie kan alleen gebruikt worden met mod_php (niet met een CGI versie).',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Je moet webserverauthenticatie instellen voordat je phpBB naar deze authenticatiemethode overschakelt. De webserver moet de geauthenticeerde gebruikersnaam doorgeven in REMOTE_USER en het volledige forum moet hiermee beveiligd zijn. Onthoud dat de gebruikersnaam die je gebruikt voor webserverauthenticatie gelijk moet zijn aan je phpBB-gebruikersnaam.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP-base <var>dn</var>',
@@ -492,7 +493,7 @@ $lang = array_merge($lang, array(
 	'SERVER_NAME'				=> 'Domeinnaam',
 	'SERVER_NAME_EXPLAIN'		=> 'De domeinnaam waar dit forum op draait (bijvoorbeeld: <samp>www.voorbeeld.nl</samp>).',
 	'SERVER_PORT'				=> 'Server poort',
-	'SERVER_PORT_EXPLAIN'		=> 'De poort waar je server op draait, gebruikelijk 80, wijzig dit alleen als deze anders is.',
+	'SERVER_PORT_EXPLAIN'		=> 'De poort waar je server op draait (bijv. "443" bij <em>https</em> of "80" bij <em>http</em>). Wijzig dit alleen als deze anders is.',
 	'SERVER_PROTOCOL'			=> 'Serverprotocol',
 	'SERVER_PROTOCOL_EXPLAIN'	=> 'Dit wordt gebruikt als serverprotocol als deze instellingen geforceerd worden. Indien leeg of niet geforceerd, zal het protocol vastgesteld worden door de cookie beveiligingsinstelling (<samp>http://</samp> of <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'Server URL-instellingen',
