@@ -64,7 +64,6 @@ $lang = array_merge($lang, array(
 	'ACCOUNT_DEACTIVATED'			=> 'Je account is handmatig gedeactiveerd en is alleen te heractiveren door een beheerder.',
 	'ACP'							=> 'Beheerderspaneel',
 	'ACP_SHORT'						=> 'Beheer',
-	'ACTIVATION_ALREADY_SENT'		=> 'De activatie-e-mail is al verstuurd naar je e-mailadres. Je kunt het over 24 uur opnieuw proberen. Mocht je problemen blijven houden, neem dan contact op met de beheerder.',
 	'ACTIVE'						=> 'actief',
 	'ACTIVE_ERROR'					=> 'De opgevraagde gebruikersnaam is momenteel inactief. Als je problemen hebt met het activeren van je account, neem dan contact op met de beheerder.',
 	'ADMINISTRATOR'					=> 'Beheerder',
@@ -185,6 +184,7 @@ $lang = array_merge($lang, array(
 	'CONFIRM_CODE'			=> 'Bevestigingscode',
 	'CONFIRM_CODE_EXPLAIN'	=> 'Voer de code exact in zoals deze weergegeven wordt. Alle letters zijn niet hoofdlettergevoelig.',
 	'CONFIRM_CODE_WRONG'	=> 'De bevestigingscode die je hebt ingevuld is niet correct.',
+	'CONFIRM_EXPIRED'		=> 'Deze bevestiging is verlopen. Bevestig opnieuw.<br><br>%s',
 	'CONFIRM_OPERATION'		=> 'Weet je zeker dat je deze actie wil uitvoeren?',
 	'CONFIRM_AVATAR_DELETE' => 'Weet je zeker dat je deze avatar wil verwijderen?',
 	'CONGRATULATIONS'		=> 'Felicitaties aan',
@@ -997,6 +997,16 @@ $lang = array_merge($lang, array(
 		'Oct'		=> 'okt',
 		'Nov'		=> 'nov',
 		'Dec'		=> 'dec',
+
+		// Ante meridiem and post meridiem for the "a" (lowercase) and "A" (uppercase) date format characters.
+		// These entries are required for all languages. Translate them if your language writes am/pm
+		// differently from English, otherwise keep the English values unchanged.
+		'MERIDIEM'	=> array(
+			'am'	=> 'am',
+			'pm'	=> 'pm',
+			'AM'	=> 'AM',
+			'PM'	=> 'PM',
+		),
 	),
 
 	// Timezones can be translated. We use this for the Etc/GMT timezones here,

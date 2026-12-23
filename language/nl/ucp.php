@@ -68,8 +68,8 @@ $lang = array_merge($lang, array(
 	'ACCOUNT_EMAIL_CHANGED_ADMIN'	=> 'Je account is bijgewerkt. Dit forum vereist echter heractivatie van je account account door een beheerder bij verandering van een e-mailadres. Er is een e-mail verstuurd naar de beheerders en je zal geïnformeerd worden wanneer je account is geheractiveerd.',
 	'ACCOUNT_INACTIVE'				=> 'Je account is aangemaakt. Dit forum vereist echter accountactivatie. Er is een activatiesleutel verstuurd naar het e-mailadres dat je hebt opgegeven. Controleer je e-mail voor meer informatie. Bekijk voor de zekerheid ook de map ongewenste e-mail. Het kan een tijdje duren voor je de e-mail ontvangt, dit is afhankelijk van je e-mailprovider.',
 	'ACCOUNT_INACTIVE_ADMIN'		=> 'Je account is aangemaakt. Dit forum vereist echter accountactivatie door een beheerder. Er is een e-mail verstuurd naar de beheerders en je zal geïnformeerd worden wanneer je account is geactiveerd.',
-	'ACTIVATION_EMAIL_SENT'			=> 'De activatie-e-mail is verstuurd naar je e-mailadres.',
-	'ACTIVATION_EMAIL_SENT_ADMIN'	=> 'De activatie-e-mail is verstuurd naar de beheerders.',
+	'ACTIVATION_EMAIL_SENT'			=> 'Er is een activatie-e-mail verstuurd naar het opgegeven adres als de opgegeven gebruikersnaam en het e-mailadres correct zijn. Activatie-e-mails zijn beperkt tot één per 24 uur. Als je problemen blijft houden met het activeren van je account, neem dan contact op met een forumbeheerder.',
+	'ACTIVATION_EMAIL_SENT_ADMIN'	=> 'Er is een activatie-e-mail verstuurd naar de e-mailadressen van de beheerders als de opgegeven gebruikersnaam en het e-mailadres correct zijn. Activatie-e-mails zijn beperkt tot één per 24 uur. Als je problemen blijft houden met het activeren van je account, neem dan contact op met een forumbeheerder.',
 	'ADD'							=> 'Toevoegen',
 	'ADD_BCC'						=> '[BCC] toevoegen',
 	'ADD_FOES'						=> 'Nieuwe vijanden toevoegen',
@@ -658,6 +658,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Gebruikersgroepen stellen forumbeheerders beter in staat om gebruikers te beheren. Standaard zul je geplaatst worden in een bepaalde groep, je standaardgroep. Deze groep bepaalt hoe je voor anderen zichtbaar bent, bijvoorbeeld de kleur van je gebruikersnaam, avatar, rang, etc. Afhankelijk van de instellingen van de beheerder kun je al dan niet van groep veranderen. Je kunt ook aan groepen toegevoegd worden of jezelf eraan toevoegen. Sommige groepen kunnen je extra permissies geven om inhoud te kunnen zien of om je mogelijkheden op andere gebieden uit te breiden.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Groepsleiders kunnen de gegevens van hun gebruikersgroepen wijzigen, zoals de naam, beschrijving, kleur, rang of avatar, en leden toevoegen, verwijderen of goedkeuren. Afhankelijk van je permissies zijn sommige van deze opties mogelijk niet beschikbaar.',
 	'GROUP_LEADER'		=> 'Leiderschappen',
 	'GROUP_MEMBER'		=> 'Lidmaatschappen',
 	'GROUP_PENDING'		=> 'Lidmaatschappen in behandeling',

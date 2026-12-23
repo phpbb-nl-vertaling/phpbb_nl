@@ -232,6 +232,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'Serverconfiguratie',
 	'SCRIPT_PATH'				=> 'Scriptpad',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Het pad waar phpBB zich bevindt, relatief ten opzichte van het domeinnaam, bijvoorbeeld <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Je moet een domeinnaam opgeven.',
 ));
 
 // Default database schema entries...
